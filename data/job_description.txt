@@ -1,0 +1,14 @@
+We are looking for a Python Developer with experience in building scalable applications.
+
+Required Skills:
+- Strong knowledge of Python
+- Experience with Django or Flask
+- Understanding of REST APIs
+- Knowledge of databases like MySQL or MongoDB
+- Familiarity with Git and version control
+
+Responsibilities:
+- Develop and maintain backend services
+- Write clean and efficient code
+- Collaborate with frontend developers
+- Debug and improve application performance
